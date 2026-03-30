@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Góc Tỏa Sáng - Bứt phá kỹ năng nói</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .glass-card { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .gradient-text { background: linear-gradient(90deg, #fbbf24, #f59e0b); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <nav class="sticky top-0 z-50 glass-card px-6 py-4 flex justify-between items-center">
+        <div class="text-2xl font-bold gradient-text"><i class="fas fa-microphone-alt mr-2"></i>GÓC TỎA SÁNG</div>
+        <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-wider">
+            <a href="#home" class="hover:text-yellow-400 transition">Trang chủ</a>
+            <a href="#ai-talk" class="hover:text-yellow-400 transition">Luyện nói AI</a>
+            <a href="#stage" class="hover:text-yellow-400 transition">Sân khấu ảo</a>
+            <a href="#topics" class="hover:text-yellow-400 transition">Gợi ý chủ đề</a>
+        </div>
+        <button class="bg-yellow-500 hover:bg-yellow-600 text-slate-900 px-5 py-2 rounded-full font-bold transition">
+            Đăng nhập
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="py-20 px-6 text-center max-w-4xl mx-auto">
+        <h1 class="text-5xl md:text-6xl font-extrabold mb-6">Đừng đợi hoàn hảo mới bắt đầu.</h1>
+        <p class="text-xl text-slate-400 mb-8 leading-relaxed">
+            Nền tảng giúp bạn bứt phá kỹ năng nói và tư duy sắc bén cùng AI. 
+            Hãy để tiếng nói của bạn trở thành sức mạnh truyền cảm hứng mỗi ngày!
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="#ai-talk" class="bg-white text-slate-900 px-8 py-3 rounded-lg font-bold hover:bg-yellow-400 transition">Bắt đầu ngay</a>
+            <div class="w-full mt-4 italic text-yellow-500">"Mọi nỗ lực của bạn đều được trân trọng tại đây."</div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 space-y-24 pb-20">
+
+        <!-- Section 1: Luyện nói với AI -->
+        <section id="ai-talk" class="glass-card rounded-3xl p-8 md:p-12">
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4 italic">Luyện nói cùng AI</h2>
+                    <p class="text-slate-300 mb-6">Nâng cao tiếng Anh, rèn kỹ năng tranh biện và mở rộng tư duy. Luôn nhận được câu trả lời chi tiết và hữu ích.</p>
+                    <div class="space-y-4">
+                        <div class="bg-slate-800 p-4 rounded-xl border-l-4 border-yellow-500">
+                            <p class="text-sm">Bạn: "AI ơi, làm sao để bớt run khi thuyết trình?"</p>
+                        </div>
+                        <div class="bg-slate-700 p-4 rounded-xl">
+                            <p class="text-sm">AI: "Hãy thử hít thở sâu 3 nhịp và tập trung vào thông điệp bạn muốn truyền tải..."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="w-48 h-48 bg-yellow-500/20 rounded-full flex items-center justify-center mx-auto mb-6 animate-pulse">
+                        <i class="fas fa-robot text-6xl text-yellow-500"></i>
+                    </div>
+                    <button class="bg-red-500 hover:bg-red-600 px-6 py-3 rounded-full font-bold flex items-center mx-auto transition">
+                        <i class="fas fa-microphone mr-2"></i> Nhấn để nói với AI
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Sân khấu ảo -->
+        <section id="stage" class="space-y-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold">Sân Khấu Ảo</h2>
+                <p class="text-slate-400">Hãy thỏa sức thể hiện bản thân tại đây!</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Video Item Placeholder -->
+                <div class="glass-card rounded-2xl overflow-hidden group">
+                    <div class="aspect-video bg-slate-800 flex items-center justify-center group-hover:bg-slate-700 transition">
+                        <i class="fas fa-play-circle text-4xl opacity-50"></i>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold">Bài thuyết trình: Bảo vệ môi trường</h4>
+                        <p class="text-xs text-slate-500">Người đăng: Minh Anh • 2 giờ trước</p>
+                        <div class="mt-4 flex justify-between text-sm">
+                            <span><i class="fas fa-heart text-red-500"></i> 12</span>
+                            <span><i class="fas fa-comment text-yellow-500"></i> 5 góp ý</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Upload Box -->
+                <div class="border-2 border-dashed border-slate-700 rounded-2xl flex flex-col items-center justify-center p-8 hover:border-yellow-500 transition cursor-pointer">
+                    <i class="fas fa-cloud-upload-alt text-4xl mb-4 text-slate-500"></i>
+                    <p class="font-bold">Đăng bài nói của bạn</p>
+                    <p class="text-xs text-slate-500 mt-2 italic">Hệ thống sẽ gửi lời khen ngay khi bạn hoàn tất!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Gợi ý Topic & Video -->
+        <section id="topics" class="grid md:grid-cols-2 gap-12">
+            <div>
+                <h3 class="text-2xl font-bold mb-6 italic"><i class="fas fa-lightbulb mr-2 text-yellow-500"></i>Gợi ý chủ đề tuần này</h3>
+                <ul class="space-y-3">
+                    <li class="glass-card p-4 rounded-lg hover:translate-x-2 transition cursor-pointer">AI đang giúp con người hay khiến ta phụ thuộc?</li>
+                    <li class="glass-card p-4 rounded-lg hover:translate-x-2 transition cursor-pointer">Đi
